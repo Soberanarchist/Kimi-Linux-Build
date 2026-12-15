@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Kimi Native Linux
+Comment=Kimi Linux community build
+Exec=@@INSTALL_ROOT@@/run-kimi-native.sh
+Path=@@INSTALL_ROOT@@
+Icon=@@INSTALL_ROOT@@/native/app/assets/tray-icon.png
+Terminal=false
+Categories=Office;
+StartupWMClass=kimi-desktop

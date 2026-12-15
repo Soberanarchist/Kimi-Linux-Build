@@ -1,0 +1,8 @@
+build/
+dist/
+native/
+*.exe
+*.asar
+*.log
+.DS_Store
+
